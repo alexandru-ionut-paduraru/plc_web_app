@@ -13,9 +13,11 @@
         <title>Page</title>
         <script src="../static/js/bootstrap.min.js" ></script>
         <link href="../static/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Load plotly.js into the DOM -->
+	    <script src='../static/plotly.js'></script>
     </head>
     <body>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark fixed">
             <a class="navbar-brand" href="#">Navbar</a>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -23,25 +25,11 @@
 
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav mr-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Acasa </a>
+                </li>
                 <li class="nav-item active">
-                    <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Link</a>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                    Dropdown
-                    </a>
-                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                    <a class="dropdown-item" href="#">Action</a>
-                    <a class="dropdown-item" href="#">Another action</a>
-                    <div class="dropdown-divider"></div>
-                    <a class="dropdown-item" href="#">Something else here</a>
-                    </div>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link disabled" href="#">Disabled</a>
+                    <a class="nav-link" href="/table">Tabel <span class="sr-only">(current)</span></a>
                 </li>
                 </ul>
                 <!-- <form class="form-inline my-2 my-lg-0">
@@ -51,106 +39,119 @@
             </div>
         </nav>
 
-        <div class="col-md-2 col-lg-2 d-md-block bg-light position-fixed vh-100 overflow-auto pt-2" >
-            <div class="card bg-light mb-2" style="max-width: 300px;">
-                <div class="card-header bg-secondary text-light"><h5>Productivitate sistem</h5></div>
-                <div class="card-body">
-                    <h5 class="card-title mb-0">Primary card title</h5>
-                    <p class="card-text text-end">Value</p>
-                    <h5 class="card-title">Capacitate / ora</h5>
-                    <p class="card-text">Value</p>
-                    <h5 class="card-title">Ora Resetare</h5>
-                    <p class="card-text">Value</p>
-                </div>
-            </div>
-            <div class="card bg-light mb-2" style="max-width: 300px;">
-                <div class="card-header bg-secondary text-light"><h5>Totaluri Sistem</h5></div>
-                <div class="card-body">
-                    <h5 class="card-title mb-0">Retete Executate</h5>
-                    <p class="card-text text-end">Value</p>
-                    <h5 class="card-title">Paleti DDU</h5>
-                    <p class="card-text">Value</p>
-                    <h5 class="card-title">Paleti Europalet</h5>
-                    <p class="card-text">Value</p>
-                    <h5 class="card-title">Paleti Sursa</h5>
-                    <p class="card-text">Value</p>
-                    <h5 class="card-title">Paleti Tranzit</h5>
-                    <p class="card-text">Value</p>
-                </div>
-            </div>
-        </div>
-     
-
-        <div class="col-md-10 col-lg-10 px-md-2 offset-md-2 offset-lg-2 pt-2">
-            <div class="card-deck">
-                <div class="card bg-light mb-2" style="max-width: 18rem;">
-                    <div class="card-header">Header</div>
+        <div style="margin-top: 55px;">
+            <div class="col-md-2 col-lg-2 d-md-block bg-light position-fixed vh-100 overflow-auto pt-2">
+                <div class="card bg-light mb-2" style="max-width: 300px;">
+                    <div class="card-header bg-secondary text-light"><h5>Productivitate sistem</h5></div>
                     <div class="card-body">
-                        <h5 class="card-title">Primary card title</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        <h5 class="card-title mb-0">Eficienta</h5>
+                        <h5 class="card-text text-info" style="text-align: right;">Value</h5>
+                        <h5 class="card-title">Capacitate / ora</h5>
+                        <h5 class="card-text text-info" style="text-align: right;">Value</h5>
+                        <h5 class="card-title">Ora Resetare</h5>
+                        <h5 class="card-text text-info" style="text-align: right;">Value</h5>
                     </div>
                 </div>
-                <div class="card bg-light mb-2" style="max-width: 18rem;">
-                    <div class="card-header">Header</div>
+                <div class="card bg-light mb-2" style="max-width: 300px;">
+                    <div class="card-header bg-secondary text-light"><h5>Totaluri Sistem</h5></div>
                     <div class="card-body">
-                        <h5 class="card-title">Secondary card title</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    </div>
-                </div>
-                <div class="card bg-light mb-2" style="max-width: 18rem;">
-                    <div class="card-header">Header</div>
-                    <div class="card-body">
-                        <h5 class="card-title">Success card title</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    </div>
-                </div>
-                <div class="card bg-light mb-2" style="max-width: 18rem;">
-                    <div class="card-header">Header</div>
-                    <div class="card-body">
-                        <h5 class="card-title">Danger card title</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    </div>
-                </div>
-                <div class="card bg-light mb-2" style="max-width: 18rem;">
-                    <div class="card-header">Header</div>
-                    <div class="card-body">
-                        <h5 class="card-title">Warning card title</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    </div>
-                </div>
-                <div class="card bg-light mb-2" style="max-width: 18rem;">
-                    <div class="card-header">Header</div>
-                    <div class="card-body">
-                        <h5 class="card-title">Info card title</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    </div>
-                </div>
-                <div class="card bg-light mb-2" style="max-width: 18rem;">
-                    <div class="card-header">Header</div>
-                    <div class="card-body">
-                        <h5 class="card-title">Light card title</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    </div>
-                </div>
-                <div class="card bg-light mb-2" style="max-width: 18rem;">
-                    <div class="card-header">Header</div>
-                    <div class="card-body">
-                        <h5 class="card-title">Dark card title</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        <h5 class="card-title mb-0">Retete Executate</h5>
+                        <h5 class="card-text text-info" style="text-align: right;">Value</h5>
+                        <h5 class="card-title">Paleti DDU</h5>
+                        <h5 class="card-text text-info" style="text-align: right;">Value</h5>
+                        <h5 class="card-title">Paleti Europalet</h5>
+                        <h5 class="card-text text-info" style="text-align: right;">Value</h5>
+                        <h5 class="card-title">Paleti Sursa</h5>
+                        <h5 class="card-text text-info" style="text-align: right;">Value</h5>
+                        <h5 class="card-title">Paleti Tranzit</h5>
+                        <h5 class="card-text text-info" style="text-align: right;">Value</h5>
                     </div>
                 </div>
             </div>
-
-            <div>
-                <h2>Hello from Flask</h2>
-                {% if person %}
-                <h1>Hello {{ person }}!</h1>
-                {% else %}
-                <h1>Hello, World!</h1>
-                {% endif %} 
-            </div>
-        </div>
         
 
+            <div class="col-md-10 col-lg-10 px-md-2 offset-md-2 offset-lg-2 pt-2">
+                <div class="card-deck">
+                    <div class="card bg-light mb-1 ml-2" style="max-width: 18rem;">
+                        <div class="card-header">Header</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Primary card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-light mb-1 ml-1" style="max-width: 18rem;">
+                        <div class="card-header">Header</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Secondary card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-light mb-1 ml-1" style="max-width: 18rem;">
+                        <div class="card-header">Header</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Success card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-light mb-1 ml-1" style="max-width: 18rem;">
+                        <div class="card-header">Header</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Danger card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-light mb-1 ml-1" style="max-width: 18rem;">
+                        <div class="card-header">Header</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Warning card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-light mb-1 ml-1" style="max-width: 18rem;">
+                        <div class="card-header">Header</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Info card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-light mb-1 ml-1" style="max-width: 18rem;">
+                        <div class="card-header">Header</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Light card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        </div>
+                    </div>
+                    <div class="card bg-light mb-1 ml-1" style="max-width: 18rem;">
+                        <div class="card-header">Header</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Dark card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div id="tester" style="width:100%;height:100%;"></div>
+                </div>
+
+                <div>
+                    <h2>Hello from Flask</h2>
+                    {% if person %}
+                    <h1>Hello {{ person }}!</h1>
+                    {% else %}
+                    <h1>Hello, World!</h1>
+                    {% endif %} 
+                </div>
+
+            </div>
+        </div>
+
+        <script>
+            TESTER = document.getElementById('tester');
+            Plotly.newPlot( TESTER, [{
+            x: [1, 2, 3, 4, 5],
+            y: [1, 2, 4, 8, 16] }], {
+            margin: { t: 0 } } );
+        </script>
     </body>
 </html>
